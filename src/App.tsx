@@ -1,16 +1,13 @@
-import './App.css'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-function App() {
+import BaseLayout from "./layouts/BaseLayout";
 
-  return (
-    <>
-    <body>
-      <h1>Hello, world!</h1>
-      <p>This is a paragraph of text.</p>
-      <button>Click me</button>
-    </body>
-    </>
-  )
+export default function App() {
+    return (
+        <BrowserRouter>
+            <Routes>
+                <Route index element={<BaseLayout />} />
+            </Routes>
+        </BrowserRouter>
+    );
 }
-
-export default App
