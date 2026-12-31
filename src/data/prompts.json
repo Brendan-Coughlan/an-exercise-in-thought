@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "question": "Does technological advancement necessarily improve human lives?",
+        "categories": [
+            "technology",
+            "philosophy",
+            "society"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Is ignorance ever preferable to knowledge?",
+        "categories": [
+            "philosophy",
+            "education"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Can an action be morally right if it produces harmful consequences?",
+        "categories": [
+            "ethics",
+            "philosophy"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Should education prioritize practical skills or intellectual development?",
+        "categories": [
+            "education",
+            "society"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "To what extent are our beliefs shaped by our surroundings?",
+        "categories": [
+            "psychology",
+            "philosophy",
+            "society"
+        ]
+    }
+]
