@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="footer-container">
         <div className="footer-identity">
           <p className="footer-copyright">
-            © {year} Exercise in Thought
+            © {year} An Exercise in Thought
           </p>
 
           <p className="footer-attribution">

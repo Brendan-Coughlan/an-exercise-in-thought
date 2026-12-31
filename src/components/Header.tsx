@@ -8,7 +8,7 @@ export default function Header() {
     <header className="site-header">
       <div className="header-container">
         <Link to="/" className="header-brand">
-          Exercise in Thought
+          An Exercise in Thought
         </Link>
 
         <Navigation />
