@@ -1,0 +1,65 @@
+.journal-page {
+    max-width: var(--reading-width);
+}
+
+.journal-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3xl);
+
+    padding-bottom: var(--space-xl);
+    border-bottom: 1px solid var(--border);
+}
+
+.journal-stat {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.stat-value {
+    font-family: var(--font-serif);
+    font-size: var(--text-3xl);
+    font-weight: var(--weight-medium);
+}
+
+.stat-label {
+    color: var(--text-muted);
+    font-size: var(--text-sm);
+}
+
+.journal-empty {
+    padding: var(--space-3xl) var(--space-lg);
+    text-align: center;
+}
+
+.journal-empty h2 {
+    margin: 0 0 var(--space-md);
+    font-weight: var(--weight-medium);
+}
+
+.journal-empty p {
+    max-width: 360px;
+    margin: 0 auto var(--space-lg);
+    color: var(--text-muted);
+}
+
+.journal-account-note {
+    padding: var(--space-lg);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background-color: var(--accent-subtle);
+
+    font-size: var(--text-sm);
+}
+
+.journal-account-note p {
+    margin: 0 0 var(--space-sm);
+}
+
+.journal-account-note a {
+    color: var(--accent);
+    font-weight: var(--weight-medium);
+    text-decoration: underline;
+}
