@@ -10,9 +10,9 @@
     flex-wrap: wrap;
     gap: 2rem;
 
-    max-width: 1100px;
+    max-width: var(--container-width);
     margin-inline: auto;
-    padding: 1rem 1rem;
+    padding: var(--space-md);
 }
 
 .header-brand {
