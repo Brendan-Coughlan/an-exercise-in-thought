@@ -1,75 +1,58 @@
-# React + TypeScript + Vite
+# An Exercise in Thought
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application designed to help people develop their writing and critical thinking skills through daily reflective questions.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project grew out of a personal exercise in writing regularly about open-ended questions in philosophy, technology, science, ethics, and society.
 
-## React Compiler
+The goal is to provide a simple place to think, write, and reflect without requiring an account just to begin writing.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Current features
 
-## Expanding the ESLint configuration
+- A daily writing prompt and distraction-free writing area.
+- Live word count.
+- A searchable prompt library with category filtering.
+- A structured prompt dataset and reusable prompt-selection functions.
+- Journal, account, and informational page layouts.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Planned features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Saving and revisiting written responses.
+- Individual prompt pages and improved daily prompt rotation.
+- Optional accounts and cross-device journal synchronization.
+- Writing history and progress tracking.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+The current version is a frontend prototype. Responses are held in page state; saving, authentication, and persistent journal storage are not yet implemented.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Getting started
 
+Requires Node.js and npm (use a version compatible with the project's Vite version).
+
+```bash
+npm ci
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Open the local URL displayed by Vite.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run build
+npm run preview
+npm run lint
 ```
+
+## Project structure
+
+```text
+src/
+  components/          # Header, footer, and navigation
+  layouts/             # Shared page layout
+  pages/               # Application pages
+  data/prompts.json    # Question data
+  features/prompts/    # Prompt types and selection logic
+```
+
+## Technologies
+
+React, TypeScript, Vite, React Router, and CSS.
